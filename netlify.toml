@@ -1,0 +1,13 @@
+# netlify.toml
+
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# If using Vite instead of CRA, change publish to:
+# publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
